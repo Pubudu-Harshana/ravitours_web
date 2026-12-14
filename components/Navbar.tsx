@@ -8,6 +8,7 @@ import { Menu, X, ArrowRight } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import LanguageSelector from "@/components/LanguageSelector";
 import { useLanguage } from "@/context/LanguageContext";
+import { ChristmasBanner, SantaCap } from "@/components/ChristmasTheme";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -45,29 +46,37 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         showSolidNav
-          ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80 py-3"
-          : "bg-gradient-to-b from-black/60 via-black/30 to-transparent py-5"
+          ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80"
+          : "bg-gradient-to-b from-black/60 via-black/30 to-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <ChristmasBanner />
+      <div
+        className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 transition-all duration-300 ${
+          showSolidNav ? "py-3" : "py-5"
+        }`}
+      >
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <div
-              className={`w-10 h-10 rounded-full flex items-center justify-center overflow-hidden transition-all ${
-                showSolidNav
-                  ? "bg-[#07345A]"
-                  : "bg-white/20 backdrop-blur-sm border border-white/30"
-              }`}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/ravilogo.svg"
-                alt="Ravi Tours logo"
-                className="w-full h-full object-cover"
-                width={40}
-                height={40}
-              />
+            <div className="relative">
+              <SantaCap className="w-7 h-5.5 absolute -top-2 -left-1.5 -rotate-12 z-10" />
+              <div
+                className={`w-10 h-10 rounded-full flex items-center justify-center overflow-hidden transition-all ${
+                  showSolidNav
+                    ? "bg-[#07345A]"
+                    : "bg-white/20 backdrop-blur-sm border border-white/30"
+                }`}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/ravilogo.svg"
+                  alt="Ravi Tours logo"
+                  className="w-full h-full object-cover"
+                  width={40}
+                  height={40}
+                />
+              </div>
             </div>
             <div className="flex flex-col">
               <span

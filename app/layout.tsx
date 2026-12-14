@@ -67,6 +67,7 @@ export const metadata: Metadata = {
 
 import { LanguageProvider } from "@/context/LanguageContext";
 import { Analytics } from "@vercel/analytics/next";
+import { ChristmasSnowfall } from "@/components/ChristmasTheme";
 
 export default function RootLayout({
   children,
@@ -94,6 +95,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen flex flex-col bg-[#F7FAFC] text-[#102A43] antialiased selection:bg-[#F6A623] selection:text-white">
         <LanguageProvider>
+          <ChristmasSnowfall />
           <PageLoader />
           <SmoothScroll />
           <Navbar />

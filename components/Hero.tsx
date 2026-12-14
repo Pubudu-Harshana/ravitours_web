@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowRight, Compass, ShieldCheck, Clock, Car, MapPin } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { ChristmasHeroBadge, SantaCap } from "@/components/ChristmasTheme";
 
 export default function Hero() {
   const { t } = useLanguage();
@@ -44,17 +45,24 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 xl:gap-12 items-center">
           {/* Left Column: Hero Content & CTAs */}
           <div className="lg:col-span-6 xl:col-span-5 text-white space-y-6 sm:space-y-7">
-            {/* Eyebrow Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-100">
-              <span className="w-2 h-2 rounded-full bg-[#F6A623] animate-pulse" />
-              RAVI TOURS &amp; TRAVELS
+            {/* Eyebrow Badges */}
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-100">
+                <span className="w-2 h-2 rounded-full bg-[#F6A623] animate-pulse" />
+                RAVI TOURS &amp; TRAVELS
+              </div>
+              <ChristmasHeroBadge />
             </div>
 
             {/* Main Heading & Slogan */}
             <div className="space-y-2.5">
               <h1 className="text-3xl sm:text-5xl md:text-6xl xl:text-[3.75rem] font-extrabold tracking-tight leading-[1.1]">
                 <span className="hero-gradient-text drop-shadow-sm">
-                  Discover Sri Lanka,
+                  <span className="relative inline-block">
+                    <SantaCap className="w-6 h-5 sm:w-8 sm:h-6 md:w-9 md:h-7 absolute -top-1.5 sm:-top-2.5 md:-top-3 -left-1.5 sm:-left-2 -rotate-12 z-10" />
+                    D
+                  </span>
+                  iscover Sri Lanka,
                 </span>{" "}
                 <span className="block sm:inline font-accent text-[#F6A623] font-normal italic tracking-normal drop-shadow-sm">
                   Your Way

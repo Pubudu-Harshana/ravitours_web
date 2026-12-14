@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
+import { SantaCap } from "@/components/ChristmasTheme";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -21,15 +22,18 @@ export default function Footer() {
           {/* Brand Info */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="inline-flex items-center gap-2.5">
-              <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20 overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/ravilogo.svg"
-                  alt="Ravi Tours logo"
-                  className="w-full h-full object-cover"
-                  width={40}
-                  height={40}
-                />
+              <div className="relative">
+                <SantaCap className="w-7 h-5.5 absolute -top-2 -left-1.5 -rotate-12 z-10" />
+                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/20 overflow-hidden">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/ravilogo.svg"
+                    alt="Ravi Tours logo"
+                    className="w-full h-full object-cover"
+                    width={40}
+                    height={40}
+                  />
+                </div>
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold tracking-wider text-lg text-white">
