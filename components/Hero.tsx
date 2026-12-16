@@ -21,7 +21,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-[92vh] lg:min-h-screen flex items-center justify-center pt-24 pb-16 lg:py-24 overflow-hidden">
+    <section className="relative min-h-[92vh] lg:min-h-screen flex items-center justify-center pt-36 sm:pt-36 lg:pt-32 pb-16 lg:pb-24 overflow-hidden">
       {/* Background Video with Instant-Load Poster Fallback */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <video
@@ -57,12 +57,11 @@ export default function Hero() {
             {/* Main Heading & Slogan */}
             <div className="space-y-2.5">
               <h1 className="text-3xl sm:text-5xl md:text-6xl xl:text-[3.75rem] font-extrabold tracking-tight leading-[1.1]">
-                <span className="hero-gradient-text drop-shadow-sm">
-                  <span className="relative inline-block">
-                    <SantaCap className="w-6 h-5 sm:w-8 sm:h-6 md:w-9 md:h-7 absolute -top-1.5 sm:-top-2.5 md:-top-3 -left-1.5 sm:-left-2 -rotate-12 z-10" />
-                    D
+                <span className="relative inline-block">
+                  <SantaCap className="w-6 h-5 sm:w-8 sm:h-6 md:w-9 md:h-7 absolute -top-2 sm:-top-2.5 md:-top-3 -left-1.5 sm:-left-2 -rotate-12 z-10" />
+                  <span className="hero-gradient-text drop-shadow-sm">
+                    Discover Sri Lanka,
                   </span>
-                  iscover Sri Lanka,
                 </span>{" "}
                 <span className="block sm:inline font-accent text-[#F6A623] font-normal italic tracking-normal drop-shadow-sm">
                   Your Way
